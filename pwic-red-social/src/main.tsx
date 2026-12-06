@@ -1,10 +1,15 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { RouterProvider } from 'react-router'
+import { AuthProvider } from '@/context/AuthProvider'
+import { router } from '@/router'
 import './index.css'
-import App from './App.tsx'
 
+// Arranca la app con la sesión y el router
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
   </StrictMode>,
 )

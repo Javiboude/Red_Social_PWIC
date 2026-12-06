@@ -1,1 +1,19 @@
 @import 'tailwindcss';
+
+/* Colores de la web */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+  --color-ink: #1d1d1f;
+  --color-ink-muted: #6e6e73;
+  --color-mist: #f5f5f7;
+  --color-line: #d2d2d7;
+  --color-accent: #0071e3;
+  --color-accent-hover: #0077ed;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+}
